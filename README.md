@@ -274,6 +274,7 @@ Denoising diffusion models applied to generate realistic synthetic market data â
 - [DeepMarket](https://github.com/LeonardoBerti00/DeepMarket) - Transformer-based diffusion engine for limit order book simulation; generates realistic order flows conditioned on market state.
 - [FinDiff](https://github.com/sattarov/FinDiff) - Diffusion model for generating mixed-type financial tabular data; demonstrated high fidelity for downstream tasks like fraud detection and stress testing.
 - [FTS-Diffusion](https://openreview.net/forum?id=CdjnzWsQax) - ICLR 2024 scale-invariant diffusion framework for financial time series; reduces stock prediction error by up to 17.9% when used for data augmentation.
+- [SpecStream Data Catalog](https://specstream.ai/data) : 17M+ structured CSV datasets across 105+ families covering global companies, legal subprocessors, SEC filings, and patents with source URLs.
 
 ### On-Chain / DeFi Quantitative Strategies
 
